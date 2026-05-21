@@ -1,0 +1,26 @@
+.sidebar {
+    background-color: var(--main-color);
+    color: var(--whit-color);
+    width: 250px;
+
+}
+.icon,
+.linkTitle{
+        font-size: 1.2rem;
+
+}
+.navItem{
+    text-decoration: none;
+    color: var(--whit-color);
+    cursor: pointer;
+    transition: background 1s ;
+}
+
+.navItem:hover {
+transform: translateY(-5px);
+background-color: 255 255 255 0.25;
+}
+
+.image{
+    width: 30px;
+}
